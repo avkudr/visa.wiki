@@ -1,0 +1,3 @@
+Each scene is defined using a *.json file.
+
+Coming soon...
